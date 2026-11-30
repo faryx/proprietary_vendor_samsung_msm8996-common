@@ -35,3 +35,59 @@ android_app_import {
 	soc_specific: true,
 }
 
+
+cc_prebuilt_library_shared {
+    name: "libmdmdetect_pm_prebuilt",
+    stem: "libmdmdetect",
+    vendor: true,
+    installable: false,
+    check_elf_files: false,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libmdmdetect.so"],
+        },
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/libmdmdetect.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libqmi_cci_pm_prebuilt",
+    stem: "libqmi_cci",
+    vendor: true,
+    installable: false,
+    check_elf_files: false,
+    compile_multilib: "64",
+    srcs: ["proprietary/vendor/lib64/libqmi_cci.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "libqmi_common_so_pm_prebuilt",
+    stem: "libqmi_common_so",
+    vendor: true,
+    installable: false,
+    check_elf_files: false,
+    compile_multilib: "64",
+    srcs: ["proprietary/vendor/lib64/libqmi_common_so.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "libqmi_encdec_pm_prebuilt",
+    stem: "libqmi_encdec",
+    vendor: true,
+    installable: false,
+    check_elf_files: false,
+    compile_multilib: "64",
+    srcs: ["proprietary/vendor/lib64/libqmi_encdec.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "libqmi_csi_pm_prebuilt",
+    stem: "libqmi_csi",
+    vendor: true,
+    installable: false,
+    check_elf_files: false,
+    compile_multilib: "64",
+    srcs: ["proprietary/vendor/lib64/libqmi_csi.so"],
+}
