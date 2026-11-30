@@ -79,6 +79,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libblurdetection.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libblurdetection.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libblurdetection_interface.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libblurdetection_interface.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libdejagging_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdejagging_core.so \
+    vendor/samsung/msm8996-common/proprietary/lib64/libcutils-v29.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libcutils-v29.so \
     vendor/samsung/msm8996-common/proprietary/lib64/libdiag_system.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libdiag_system.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libflashedlls_interface.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libflashedlls_interface.so \
     vendor/samsung/msm8996-common/proprietary/lib64/libfloatingfeature.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libfloatingfeature.so \
@@ -232,8 +233,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/msm8996-common/proprietary/media/percentage.spi:$(TARGET_COPY_OUT_SYSTEM)/media/percentage.spi \
     vendor/samsung/msm8996-common/proprietary/media/temperature_limit_usb.spi:$(TARGET_COPY_OUT_SYSTEM)/media/temperature_limit_usb.spi \
     vendor/samsung/msm8996-common/proprietary/media/water_protection_usb.spi:$(TARGET_COPY_OUT_SYSTEM)/media/water_protection_usb.spi \
-    vendor/samsung/msm8996-common/proprietary/product/lib64/libaptXHD_encoder.so:$(TARGET_COPY_OUT_PRODUCT)/lib64/libaptXHD_encoder.so \
-    vendor/samsung/msm8996-common/proprietary/product/lib64/libaptX_encoder.so:$(TARGET_COPY_OUT_PRODUCT)/lib64/libaptX_encoder.so \
     vendor/samsung/msm8996-common/proprietary/saiv/face/attr/gae/MeanFea.bin:$(TARGET_COPY_OUT_SYSTEM)/saiv/face/attr/gae/MeanFea.bin \
     vendor/samsung/msm8996-common/proprietary/saiv/face/attr/gae/ParaFea.bin:$(TARGET_COPY_OUT_SYSTEM)/saiv/face/attr/gae/ParaFea.bin \
     vendor/samsung/msm8996-common/proprietary/saiv/face/attr/gae/PmAgeFeatSelIdx.bin:$(TARGET_COPY_OUT_SYSTEM)/saiv/face/attr/gae/PmAgeFeatSelIdx.bin \
@@ -1162,6 +1161,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libcdsprpc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcdsprpc.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libcpion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcpion.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libdataitems.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdataitems.so \
+    vendor/samsung/msm8996-common/proprietary/vendor/lib64/libcutils-v29.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcutils-v29.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libdiag.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdiag.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libdiagjni.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdiagjni.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libdisp-aba.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisp-aba.so \
@@ -1248,6 +1248,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libtime_genoff.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtime_genoff.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libtinyxml2_1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinyxml2_1.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libulp2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libulp2.so \
+    vendor/samsung/msm8996-common/proprietary/vendor/lib64/libutils-v29.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libutils-v29.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libxtadapter.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libxtadapter.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libxtwifi_ulp_adaptor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libxtwifi_ulp_adaptor.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/sensor_calibrate.so:$(TARGET_COPY_OUT_VENDOR)/lib64/sensor_calibrate.so \
