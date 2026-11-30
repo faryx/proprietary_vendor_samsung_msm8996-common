@@ -1161,6 +1161,9 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libcutils-v29.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcutils-v29.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib/libbinder-v28.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbinder-v28.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libbinder-v28.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbinder-v28.so \
+    vendor/samsung/msm8996-common/proprietary/vendor/lib64/libutils-v28.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libutils-v28.so \
+    vendor/samsung/msm8996-common/proprietary/vendor/lib/libutils-v28.so:$(TARGET_COPY_OUT_VENDOR)/lib/libutils-v28.so \
+    vendor/samsung/msm8996-common/proprietary/vendor/lib/libcutils-v29.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcutils-v29.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libdiag.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdiag.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libdiagjni.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdiagjni.so \
     vendor/samsung/msm8996-common/proprietary/vendor/lib64/libdisp-aba.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisp-aba.so \
